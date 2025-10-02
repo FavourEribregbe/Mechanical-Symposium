@@ -1,0 +1,280 @@
+/* GENERAL */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  background: #f8f9fa;
+  color: #333;
+}
+h1{
+    color: #fff;
+    font-size: 48px;
+    font-weight: bolder;
+}
+
+h2{
+    margin-bottom: 15px;
+  color: #003366;
+  font-size: 40px;
+}
+ h3 {
+  margin-bottom: 15px;
+  color: #003366;
+  font-size: 23px;
+}
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+.container p{
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.section-img {
+  max-width: 100%;
+  border-radius: 10px;
+  margin-top: 20px;
+  display: block;
+}
+
+/* HEADER */
+
+header {
+  position: relative;
+  background-image: url("images/background.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+  text-align: center;
+  padding: 100px 20px; 
+  overflow: hidden;
+}
+
+header .logo {
+  width: 310px;
+  height: 300px;
+  margin-bottom: 15px;
+  border-radius: 70px;
+}
+
+/* Overlay */
+
+header::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 0;
+}
+
+header .banner {
+  position: relative;
+  z-index: 1;
+}
+
+.banner p{
+    font-size: 28px;
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+header .btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #ffcc00;
+  color: #003366;
+  font-weight: bold;
+  font-size: 25px;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: 0.3s;
+  height: 40px;
+  width: 200;
+}
+header .btn:hover {
+  background: #ffaa00;
+}
+
+/* NAVBAR */
+nav {
+  background: #002244;
+  padding: 12px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  height: 50px;
+}
+nav a {
+  color: white;
+  margin: 0 20px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+  font-size: 25px;
+}
+nav a:hover {
+  color: #ffcc00;
+}
+
+/* CARDS */
+.card {
+  background: #fff;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 8px;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+  height: 13rem;
+}
+
+
+/* PROGRAMME TABLE */
+.programme-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  background: #fff;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.schedule{
+    font-size: 22px;
+}
+
+.programme-table th, 
+.programme-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+.programme-table th {
+  background: #003366;
+  color: white;
+  font-weight: bold;
+}
+.programme-table tr:hover {
+  background: #f1f1f1;
+}
+.programme-table td {
+  font-size: 14px;
+}
+
+/* SPEAKERS */
+.speaker-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+.speaker-card {
+  flex: 1 1 250px;
+  max-width: 300px;
+  width: 500px;
+  height: 450px;
+  background: #fff;
+  padding: 15px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+}
+.speaker-card img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.activities {
+  padding: 60px 20px;
+  background: #f8f9fa;
+  text-align: center;
+}
+
+.activities h2 {
+  font-size: 2.3rem;
+  margin-bottom: 30px;
+}
+
+.activities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.activities-grid h3{
+  font-size: 27px;
+}
+
+.activities-grid p{
+  font-size: 20px;
+}
+
+.activity-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  height: 270px;
+}
+
+/* FOOTER */
+footer {
+  background: #003366;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 23px;
+}
+footer .socials a {
+  color: white;
+  margin: 0 10px;
+  font-size: 22px;
+  transition: 0.3s;
+}
+footer .socials a:hover {
+  color: #ffcc00;
+}
+
+
+/* MEDIA QUERIES FOR MOBILE  */
+@media (max-width: 992px) {
+  header h1 { font-size: 2rem; }
+  .banner p { font-size: 1.8rem; }
+  header .btn { font-size: 1.7rem; padding: 12px 24px; width: 250px; height: 60px; }
+  nav{ font-size: 2.7rem; height: 80px;}
+  .container p { font-size: 1.8rem; }
+  .container h3 { font-size: 2rem; }
+  .speaker-card { max-width: 80%; height: auto; }
+  .activities-grid { grid-template-columns: repeat(2, 1fr); }
+  .activities-grid { grid-template-columns: 1fr; }
+  .activities-grid h3 { font-size: 2.3rem; }
+  .activities-grid p { font-size: 2rem; }
+  footer .socials a { font-size: 2rem; margin: 0 6px; }
+  .programme-table { display: block; overflow-x: auto; font-size: 1.4rem; }
+}
+
+@media (max-width: 600px) {
+  header { padding: 40px 15px; }
+  header h1 { font-size: 1.6rem; }
+  .banner p { font-size: 1.5rem; }
+  header .btn { font-size: 1.5rem; padding: 10px 20px; }
+  .container p { font-size: 2rem; }
+  .programme-table { display: block; overflow-x: auto; font-size: 1.4rem; }
+  .speaker-grid { flex-direction: column; align-items: center; }
+  .speaker-card { max-width: 90%; }
+  .activities-grid { grid-template-columns: 1fr; }
+  .activities-grid h3 { font-size: 2rem; }
+  .activities-grid p { font-size: 1.4rem; }
+  .contact-item { font-size: 1.5rem; gap: 12px; }
+  footer { font-size: 0.9rem; }
+  footer .socials a { font-size: 1.3rem; margin: 0 6px; }
+}
